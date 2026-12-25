@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:59:41.634564+00:00",
+  "generated_at": "2026-12-25T08:17:30.439719+00:00",
   "source": "curated_yaml+live_merge",
   "live_fetch": {
     "sources": {
@@ -16,12 +16,12 @@
       },
       "openrouter_catalog": {
         "ok": true,
-        "model_count": 490,
+        "model_count": 489,
         "vendor_count": 67
       }
     },
     "ok": true,
-    "fetched_at": "2026-12-24T07:59:41.634564+00:00",
+    "fetched_at": "2026-12-25T08:17:30.439719+00:00",
     "models_matched": 7,
     "models_missing": [],
     "errors": []
@@ -31,6 +31,10 @@
     "models.json"
   ],
   "changelog": [
+    {
+      "at": "2026-12-25T08:17:30.439719+00:00",
+      "note": "Merged providers.yaml + live sources (7 OpenRouter models)"
+    },
     {
       "at": "2026-12-24T07:59:41.634564+00:00",
       "note": "Merged providers.yaml + live sources (7 OpenRouter models)"
@@ -46,17 +50,13 @@
     {
       "at": "2026-12-21T08:01:29.500457+00:00",
       "note": "Merged providers.yaml + live sources (7 OpenRouter models)"
-    },
-    {
-      "at": "2026-12-20T07:19:34.777424+00:00",
-      "note": "Merged providers.yaml + live sources (7 OpenRouter models)"
     }
   ],
   "stale_warning": "Optional enrichments partial: HF Hub meta-llama/Llama-3.1-8B: HTTP Error 401: Unauthorized",
   "catalog": {
     "source": "openrouter",
-    "generated_at": "2026-12-24T07:59:42.021942+00:00",
-    "model_count": 490,
+    "generated_at": "2026-12-25T08:17:30.847403+00:00",
+    "model_count": 489,
     "vendor_count": 67,
     "ok": true
   }
